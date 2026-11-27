@@ -28,15 +28,17 @@
 
 ---
 
-##  About Me
+## About Me
 
-*  Currently building and learning with the **MERN Stack**
-*  Passionate about **Data Structures & Algorithms**
-*  Regularly practicing **Competitive Programming**
-*  Interested in **Full-Stack Web Development**
-*  Exploring **AI, APIs and intelligent web applications**
-*  Building real-world projects to strengthen my development skills
-*  Working towards becoming a Software Engineer who builds impactful products
+I'm a Computer Science undergraduate passionate about building software, solving problems, and exploring emerging technologies.
+
+-  Building full-stack applications with the **MERN Stack**
+-  Strengthening problem-solving skills through **DSA and Competitive Programming**
+-  Exploring **AI/ML, Generative AI, and intelligent applications**
+-  Interested in backend engineering, APIs, and scalable systems
+-  Turning ideas into practical projects and continuously learning by building
+
+**Always curious. Always building. Always learning.**
 
 ---
 
