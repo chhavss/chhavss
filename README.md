@@ -3,7 +3,11 @@
 </p>
 
 <p align="center">
-  <b>CSE Undergrad @ MSIT</b> · Software / AI-ML Engineer · MERN · RAG · Agentic AI · Deep Learning
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=F472B6&center=true&vCenter=true&width=600&lines=CSE+Undergrad+%40+MSIT" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  Software / AI-ML Engineer · MERN · RAG · Agentic AI · Deep Learning
 </p>
 
 <p align="center">
