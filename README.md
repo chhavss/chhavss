@@ -1,6 +1,4 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=65&duration=3000&pause=1000&color=E9D5FF&center=true&vCenter=true&width=500&height=90&lines=Chhavi" />
-</h1>
+<h1 align="center">Chhavi</h1>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=C084FC&background=2D1B4E&center=true&vCenter=true&width=480&height=50&lines=CSE+Undergrad+%40+MSIT" />
 </p>
