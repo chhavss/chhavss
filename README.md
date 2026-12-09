@@ -119,6 +119,36 @@ I'm a Computer Science undergraduate passionate about building software, solving
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=chhavss&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=CBA6F7&icon_color=F5A9D0&text_color=E6EDF3"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=chhavss&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=CBA6F7&text_color=E6EDF3"
+    height="180"
+  />
+</p>
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=chhavss&bg_color=0D1117&color=CBA6F7&line=F5A9D0&point=FFFFFF&area=true&hide_border=true"
+    width="100%"
+  />
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=chhavss&theme=tokyonight&hide_border=true&background=0D1117&ring=CBA6F7&fire=F5A9D0&currStreakLabel=CBA6F7"
+  />
+</p>
+
 ---
 
 #  Career Focus
