@@ -120,24 +120,6 @@ I'm a Computer Science undergraduate passionate about building software, solving
 ---
 
 
-#  Career Focus
-
-```text
-DSA → Problem Solving → Full Stack Development → Real-World Projects
-                         ↓
-                  Software Engineering
-```
-
-I'm currently focused on strengthening my problem-solving skills, building production-oriented web applications, contributing to open source, and preparing for software engineering internships.
-
----
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=CHHAVSS&bg_color=0d1117&color=ff69b4&line=ff69b4&point=ff69b4&area=true&hide_border=true"
-    width="95%"
-  />
-</p>
 
 
 #  Connect With Me
