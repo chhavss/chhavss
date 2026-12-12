@@ -139,21 +139,6 @@ I'm currently focused on strengthening my problem-solving skills, building produ
   />
 </p>
 
-#  Coding Profiles
-
-<p align="center">
-  <a href="https://leetcode.com/u/CHHAVSS/">
-    <img src="https://leetcard.jacoblin.cool/CHHAVSS?theme=dark&font=Karma&ext=contest" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/CHHAVSS/">
-    <img src="https://img.shields.io/badge/LeetCode-CHHAVSS-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
-</p>
-
----
 
 #  Connect With Me
 
