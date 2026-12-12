@@ -139,8 +139,6 @@ I'm a Computer Science undergraduate passionate about building software, solving
 💼 **LinkedIn:**
 https://www.linkedin.com/in/chhavi-31418231b/
 
-💻 **GitHub:**
-https://github.com/chhavss
 
 🟠 **LeetCode:**
 https://leetcode.com/u/CHHAVSS/
